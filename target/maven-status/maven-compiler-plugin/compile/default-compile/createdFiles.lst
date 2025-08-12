@@ -1,0 +1,5 @@
+com/example/batchprocessing/BatchConfiguration.class
+com/example/batchprocessing/BatchProcessingApplication.class
+com/example/batchprocessing/JobCompletionNotificationListener.class
+com/example/batchprocessing/Person.class
+com/example/batchprocessing/PersonItemProcessor.class
